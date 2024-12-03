@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="agency.TestCar" tests="10" skipped="0" failures="0" errors="0" timestamp="2024-12-03T10:07:08" hostname="DESKTOP-S13BO7A" time="0.073">
+  <properties/>
+  <testcase name="testConstructionOfTooOldVehicle()" classname="agency.TestCar" time="0.051"/>
+  <testcase name="testIsNew()" classname="agency.TestCar" time="0.002"/>
+  <testcase name="testToString()" classname="agency.TestCar" time="0.003"/>
+  <testcase name="testConstructionOfFutureVehicle()" classname="agency.TestCar" time="0.001"/>
+  <testcase name="testConstructionOfTooOldCar()" classname="agency.TestCar" time="0.001"/>
+  <testcase name="testGetters()" classname="agency.TestCar" time="0.005"/>
+  <testcase name="testConstructionOfVehicleWithNoSeats()" classname="agency.TestCar" time="0.001"/>
+  <testcase name="testThatCarImplementsVehicle()" classname="agency.TestCar" time="0.001"/>
+  <testcase name="testDailyRentalPrice()" classname="agency.TestCar" time="0.001"/>
+  <testcase name="testConstructionOfFutureCar()" classname="agency.TestCar" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
