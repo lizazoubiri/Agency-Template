@@ -12,8 +12,6 @@ import static org.assertj.core.api.Assertions.assertThatIllegalArgumentException
 
 
 class TestCar {
-  // TODO : décommenter le code ci-dessous pour tester la tâche 2.
-  /*
 
   Car catalinaCar = new Car(apple, catalina, catalinaYear, catalinaNumberOfSeats);
   Car windows95Car = new Car(microsoft, windows95, windows95Year, windows95NumberOfSeats);
@@ -115,10 +113,9 @@ class TestCar {
 
   @Test
   void testToString(){
-    String expectedStringMacOs = "Car Apple Catalina 2019 (3 seats) : 120.0€";
+    String expectedStringMacOs = "Car Apple Catalina 2019 (3 seats) : 120,00€";
     assertThat(catalinaCar).returns(expectedStringMacOs, Objects::toString);
-    String expectedStringWin = "Car Microsoft Windows95 1995 (1 seat) : 20.0€";
+    String expectedStringWin = "Car Microsoft Windows95 1995 (1 seat) : 20,00€";
     assertThat(windows95Car).returns(expectedStringWin, Objects::toString);
   }
-  */
 }
