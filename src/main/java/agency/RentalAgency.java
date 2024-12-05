@@ -37,10 +37,16 @@ public class RentalAgency {
         return new ArrayList<>(vehicles);
     }
 
-    public List<Vehicle> select(Predicate<Vehicle> criteria) {
+    public List<Vehicle> select(Predicate<Vehicle> criterion) {
         return vehicles.stream()
-                .filter(criteria)
+                .filter(criterion)
                 .collect(Collectors.toList());
+    }
+
+    public void printSelectedVehicles(Predicate<Vehicle> criterion) {
+        vehicles.stream()
+                .filter(criterion)
+                .forEach(System.out::println);
     }
 
     public double rentVehicle(Client client, Vehicle vehicle) {

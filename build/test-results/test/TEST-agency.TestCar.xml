@@ -1,15 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="agency.TestCar" tests="10" skipped="0" failures="0" errors="0" timestamp="2024-12-05T12:49:01" hostname="DESKTOP-S13BO7A" time="0.203">
+<testsuite name="agency.TestCar" tests="10" skipped="0" failures="0" errors="0" timestamp="2024-12-05T13:04:40" hostname="DESKTOP-S13BO7A" time="0.162">
   <properties/>
-  <testcase name="testConstructionOfTooOldVehicle()" classname="agency.TestCar" time="0.155"/>
+  <testcase name="testConstructionOfTooOldVehicle()" classname="agency.TestCar" time="0.115"/>
   <testcase name="testIsNew()" classname="agency.TestCar" time="0.005"/>
-  <testcase name="testToString()" classname="agency.TestCar" time="0.007"/>
+  <testcase name="testToString()" classname="agency.TestCar" time="0.005"/>
   <testcase name="testConstructionOfFutureVehicle()" classname="agency.TestCar" time="0.002"/>
   <testcase name="testConstructionOfTooOldCar()" classname="agency.TestCar" time="0.002"/>
-  <testcase name="testGetters()" classname="agency.TestCar" time="0.01"/>
+  <testcase name="testGetters()" classname="agency.TestCar" time="0.011"/>
   <testcase name="testConstructionOfVehicleWithNoSeats()" classname="agency.TestCar" time="0.002"/>
   <testcase name="testThatCarImplementsVehicle()" classname="agency.TestCar" time="0.001"/>
-  <testcase name="testDailyRentalPrice()" classname="agency.TestCar" time="0.002"/>
+  <testcase name="testDailyRentalPrice()" classname="agency.TestCar" time="0.003"/>
   <testcase name="testConstructionOfFutureCar()" classname="agency.TestCar" time="0.002"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
