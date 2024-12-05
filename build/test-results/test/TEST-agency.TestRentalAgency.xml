@@ -1,24 +1,24 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="agency.TestRentalAgency" tests="19" skipped="0" failures="0" errors="0" timestamp="2024-12-05T13:04:40" hostname="DESKTOP-S13BO7A" time="0.066">
+<testsuite name="agency.TestRentalAgency" tests="19" skipped="0" failures="0" errors="0" timestamp="2024-12-05T13:14:28" hostname="DESKTOP-S13BO7A" time="0.069">
   <properties/>
   <testcase name="testConstructionOfTooOldVehicle()" classname="agency.TestRentalAgency" time="0.002"/>
   <testcase name="testIsNew()" classname="agency.TestRentalAgency" time="0.001"/>
-  <testcase name="testToString()" classname="agency.TestRentalAgency" time="0.001"/>
+  <testcase name="testToString()" classname="agency.TestRentalAgency" time="0.002"/>
   <testcase name="testConstructionOfFutureVehicle()" classname="agency.TestRentalAgency" time="0.001"/>
-  <testcase name="testConstructionOfTooOldCar()" classname="agency.TestRentalAgency" time="0.0"/>
+  <testcase name="testConstructionOfTooOldCar()" classname="agency.TestRentalAgency" time="0.001"/>
   <testcase name="testGetters()" classname="agency.TestRentalAgency" time="0.002"/>
   <testcase name="testConstructionOfVehicleWithNoSeats()" classname="agency.TestRentalAgency" time="0.001"/>
   <testcase name="testThatCarImplementsVehicle()" classname="agency.TestRentalAgency" time="0.001"/>
   <testcase name="testDailyRentalPrice()" classname="agency.TestRentalAgency" time="0.001"/>
   <testcase name="testConstructionOfFutureCar()" classname="agency.TestRentalAgency" time="0.001"/>
-  <testcase name="testAddingSameCar()" classname="agency.TestRentalAgency" time="0.003"/>
+  <testcase name="testAddingSameCar()" classname="agency.TestRentalAgency" time="0.002"/>
   <testcase name="testRentingAVehicleNotInTheAgency()" classname="agency.TestRentalAgency" time="0.007"/>
-  <testcase name="testSameVehicleRentedTwice()" classname="agency.TestRentalAgency" time="0.001"/>
+  <testcase name="testSameVehicleRentedTwice()" classname="agency.TestRentalAgency" time="0.002"/>
   <testcase name="testRemovingExistingVehicle()" classname="agency.TestRentalAgency" time="0.012"/>
-  <testcase name="testRemovingNonExistingVehicle()" classname="agency.TestRentalAgency" time="0.002"/>
-  <testcase name="testRentingVehicles()" classname="agency.TestRentalAgency" time="0.002"/>
+  <testcase name="testRemovingNonExistingVehicle()" classname="agency.TestRentalAgency" time="0.003"/>
+  <testcase name="testRentingVehicles()" classname="agency.TestRentalAgency" time="0.003"/>
   <testcase name="testAddingCars()" classname="agency.TestRentalAgency" time="0.001"/>
-  <testcase name="testSameClientRentingSeveralVehicles()" classname="agency.TestRentalAgency" time="0.006"/>
+  <testcase name="testSameClientRentingSeveralVehicles()" classname="agency.TestRentalAgency" time="0.005"/>
   <testcase name="testSelect()" classname="agency.TestRentalAgency" time="0.002"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
