@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="agency.TestClient" tests="3" skipped="0" failures="0" errors="0" timestamp="2024-12-05T14:02:14" hostname="DESKTOP-S13BO7A" time="0.006">
+  <properties/>
+  <testcase name="testGetYearOfBirth()" classname="agency.TestClient" time="0.002"/>
+  <testcase name="testGetLastName()" classname="agency.TestClient" time="0.002"/>
+  <testcase name="testGetFirstName()" classname="agency.TestClient" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
